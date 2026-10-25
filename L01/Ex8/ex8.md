@@ -1,0 +1,1 @@
+I used AI mainly for two purposes. First, to get familiar with the Databricks platform. Second, to explain the functions and libraries used in the exercises. In addition, Genie Code, Databricks' AI-native assistant, provided code suggestions and autocomplete.
