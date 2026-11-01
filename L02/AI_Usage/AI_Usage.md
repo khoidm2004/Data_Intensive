@@ -1,0 +1,1 @@
+I did not intentionally use AI to write the code, but Databricks' built-in AI assistant offered suggestions on how to write and approach the solution. I also used Claude to learn Spark syntax and how to combine operations such as filter, select, and agg while writing the code.
